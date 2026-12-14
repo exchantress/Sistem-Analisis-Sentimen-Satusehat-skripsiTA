@@ -1,0 +1,54 @@
+# ==============================================================================
+# .gitignore — Sistem Analisis Sentimen Ulasan SATUSEHAT Mobile (Streamlit)
+# ==============================================================================
+
+# Virtual Environment (sangat besar, jangan di-push ke GitHub)
+.venv/
+venv/
+env/
+ENV/
+
+# Cache lokal proyek (Hugging Face & Matplotlib di Drive D)
+.hf_cache/
+.mpl_cache/
+.cache/
+
+# Bytecode & cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# File bobot model berukuran besar (melebihi batas 100 MB GitHub)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.zip
+
+# Output hasil prediksi / file uji lokal
+hasil_sentimen_*.csv
+*.log
+
+# Rahasia & konfigurasi sensitif
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File sistem OS (Windows / macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

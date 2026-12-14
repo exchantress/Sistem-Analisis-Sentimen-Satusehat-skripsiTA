@@ -1,0 +1,22 @@
+# Dependensi Sistem Analisis Sentimen Ulasan SATUSEHAT Mobile
+# Instalasi yang disarankan (di dalam .venv):
+#   .venv\Scripts\python.exe -m pip install --no-cache-dir -r requirements.txt
+#
+# Catatan PyTorch:
+# - Untuk GPU NVIDIA (CUDA), jalankan terlebih dahulu:
+#     .venv\Scripts\python.exe -m pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cu126
+# - Untuk CPU-only (lebih ringan ~200 MB):
+#     .venv\Scripts\python.exe -m pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+
+streamlit>=1.38.0
+torch>=2.4.0
+transformers>=4.45.0
+tokenizers>=0.20.0
+safetensors>=0.4.3
+pandas>=2.2.0
+numpy>=1.26.0
+plotly>=5.22.0
+scikit-learn>=1.5.0
+wordcloud>=1.9.3
+matplotlib>=3.9.0
+pillow>=10.0.0
